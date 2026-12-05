@@ -510,3 +510,11 @@
 {"generated_at": "2026-12-04T21:24:52.532709+00:00", "buoy": "46069", "lead_day": 2, "target_date": "2026-12-06", "avg_kts": 15.0, "dir_deg": 332.0}
 {"generated_at": "2026-12-04T21:24:53.167455+00:00", "buoy": "46025", "lead_day": 1, "target_date": "2026-12-05", "avg_kts": 9.1, "dir_deg": 318.0}
 {"generated_at": "2026-12-04T21:24:53.173816+00:00", "buoy": "46025", "lead_day": 2, "target_date": "2026-12-06", "avg_kts": 5.4, "dir_deg": 62.0}
+{"generated_at": "2026-12-05T21:11:30.815165+00:00", "buoy": "46053", "lead_day": 1, "target_date": "2026-12-06", "avg_kts": 5.4, "dir_deg": 252.0}
+{"generated_at": "2026-12-05T21:11:30.822058+00:00", "buoy": "46053", "lead_day": 2, "target_date": "2026-12-07", "avg_kts": 6.3, "dir_deg": 296.0}
+{"generated_at": "2026-12-05T21:11:31.417754+00:00", "buoy": "46054", "lead_day": 1, "target_date": "2026-12-06", "avg_kts": 16.0, "dir_deg": 335.0}
+{"generated_at": "2026-12-05T21:11:31.424124+00:00", "buoy": "46054", "lead_day": 2, "target_date": "2026-12-07", "avg_kts": 8.0, "dir_deg": 340.0}
+{"generated_at": "2026-12-05T21:11:31.887746+00:00", "buoy": "46069", "lead_day": 1, "target_date": "2026-12-06", "avg_kts": 15.4, "dir_deg": 331.0}
+{"generated_at": "2026-12-05T21:11:31.894572+00:00", "buoy": "46069", "lead_day": 2, "target_date": "2026-12-07", "avg_kts": 9.6, "dir_deg": 348.0}
+{"generated_at": "2026-12-05T21:11:32.439216+00:00", "buoy": "46025", "lead_day": 1, "target_date": "2026-12-06", "avg_kts": 5.4, "dir_deg": 69.0}
+{"generated_at": "2026-12-05T21:11:32.445494+00:00", "buoy": "46025", "lead_day": 2, "target_date": "2026-12-07", "avg_kts": 11.8, "dir_deg": 36.0}
